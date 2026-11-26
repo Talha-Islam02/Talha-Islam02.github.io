@@ -1,0 +1,11 @@
+{
+  "name": "talha-islam-architect-portfolio",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "python3 -m http.server 4173 --directory dist",
+    "check": "node scripts/check.mjs"
+  }
+}

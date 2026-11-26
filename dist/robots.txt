@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://talha-islam02.github.io/sitemap.xml
